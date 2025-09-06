@@ -1,0 +1,7 @@
+LICENSE
+README.md
+setup.py
+Medical_chatbot_Generative_Ai.egg-info/PKG-INFO
+Medical_chatbot_Generative_Ai.egg-info/SOURCES.txt
+Medical_chatbot_Generative_Ai.egg-info/dependency_links.txt
+Medical_chatbot_Generative_Ai.egg-info/top_level.txt
